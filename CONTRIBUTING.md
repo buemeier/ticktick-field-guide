@@ -28,6 +28,24 @@ If you change live-test behavior, also update:
 - `docs/TICKTICK_FIELD_GUIDE.md`
 - `docs/TICKTICK_FIELD_GUIDE.da.md`
 
+## Maintainer bandwidth
+
+This repo is open to useful feedback, but it is not a support queue.
+
+Good fits for issues and PRs:
+- reproducible field findings
+- small docs corrections
+- small, easy-to-review safety or usability improvements
+
+Poor fits:
+- open-ended support requests
+- personal setup debugging
+- requests to review private exports or accounts
+
+Preferred contact path for non-security feedback:
+- GitHub issues only
+- please do not use private messages or email for general support
+
 ## Safety rules
 
 - Only target an explicit test list

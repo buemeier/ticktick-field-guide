@@ -18,6 +18,10 @@ Instead:
 2. Send a private report to the maintainer through the safest direct channel available to you.
 3. Include reproduction steps, impact, and whether any token or live data may be exposed.
 
+For non-security feedback:
+- use GitHub issues
+- do not use private contact for general support or feature requests
+
 ## Expectations
 
 - `.env` files, tokens, and personal exports should never be committed.

@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    about: Do not open a public issue for credentials, unintended writes, or other sensitive security concerns.
+  - name: Read the field guide first
+    about: Please check the README and field guide before opening a new issue.

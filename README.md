@@ -8,6 +8,11 @@ Disclaimer:
 - This project is not affiliated with TickTick.
 - It is a research and documentation repo, not legal advice or an official API specification.
 
+Scope, up front:
+- This repo is for **proof-of-concept testing in dedicated test lists**.
+- It is **not** a general importer, a production integration, or a support service.
+- If you use it, assume you are experimenting and verifying, not relying on an official spec.
+
 Language note:
 - English is the primary public language in this repo.
 - The Danish counterpart is [README.da.md](README.da.md).
@@ -51,6 +56,13 @@ Language note:
 - write access should only target a dedicated test list
 - `config/ticktick.yaml` restricts which lists are allowed for create tests
 - reports are written to `output/`
+
+## Feedback
+
+- Preferred channel: GitHub issues
+- Best fit: reproducible field findings, small documentation fixes, and small usability or safety improvements
+- Not offered here: personal support, account troubleshooting, or review of private exports
+- If you open an issue, keep it small, specific, and free of secrets or personal data
 
 ## Guides
 
