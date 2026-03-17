@@ -4,16 +4,22 @@
 
 Offentlig proof-of-concept til at forstå TickTick create-felter gennem rigtige live-tests.
 
-Note:
-- Projektet er ikke tilknyttet TickTick.
-- Det er et research- og dokumentationsrepo, ikke juridisk rådgivning eller en officiel API-spec.
+## ✨ TL;DR
 
-Sprog-note:
-- Engelsk er det primære offentlige sprog i dette repo.
-- Den engelske hovedversion er [README.md](README.md).
-- Den danske og engelske dokumentation er tænkt til at have samme betydning.
+🧪 Dette repo hjælper dig med sikkert at teste og dokumentere, hvordan TickTick Open API create-felter faktisk opfører sig, via små reproducerbare eksperimenter i en dedikeret testliste.
 
-## Why this exists
+## ⚠️ Note
+
+- 🏷️ Projektet er ikke tilknyttet TickTick.
+- 📚 Det er et research- og dokumentationsrepo, ikke juridisk rådgivning eller en officiel API-spec.
+
+## 🌍 Sprog-Note
+
+- 🇬🇧 Engelsk er det primære offentlige sprog i dette repo.
+- 🇩🇰 Den engelske hovedversion er [README.md](README.md).
+- 🔁 Den danske og engelske dokumentation er tænkt til at have samme betydning.
+
+## 💛 Why This Exists
 
 💛 Dette repo findes, fordi det har været uventet svært og mere frustrerende end forventet at finde ud af, hvordan TickTick fungerer, eller hvordan TickTick kan bruges.
 
@@ -23,53 +29,53 @@ Sprog-note:
 
 🔦 Målet er at gøre den vej tydeligere, tryggere og lettere for den næste person.
 
-## Hvad repoet gør
+## 🧰 Hvad Repoet Gør
 
 - 🛰️ læser dine TickTick-projekter og lister via Open API
 - 🧪 opretter tydeligt mærkede testopgaver i en dedikeret testliste
 - 🔬 tester uklare felter som `parentId`, `items`, `tags`, `status` og `createdTime`
 - 📝 skriver læsbare Markdown-rapporter, så resultaterne kan deles
 
-## Hvad repoet ikke prøver at være
+## 🚫 Hvad Repoet Ikke Prøver At Være
 
-- ikke en fuld TickTick-SDK
-- ikke en komplet backup-importer
-- ikke skjult skrivning til vilkårlige lister
+- 🧱 ikke en fuld TickTick-SDK
+- 📦 ikke en komplet backup-importer
+- 🚪 ikke skjult skrivning til vilkårlige lister
 
-## Krav
+## 🧩 Krav
 
-- Python 3.12
-- en TickTick API-token i `.env`
-- en dedikeret testliste i TickTick
+- 🐍 Python 3.12
+- 🔑 en TickTick API-token i `.env`
+- 📋 en dedikeret testliste i TickTick
 
-## Opsætning
+## ⚙️ Opsætning
 
-1. Opret et virtuelt miljø.
-2. Installer repoet lokalt med `pip install -e .`.
-3. Udfyld `.env` ud fra `.env.example`.
-4. Kopiér `config/ticktick.example.yaml` til `config/ticktick.yaml`.
-5. Sæt `live_test_project_name` og `live_create_allowed_project_names` til din testliste.
+1. 🧪 Opret et virtuelt miljø.
+2. 📦 Installer repoet lokalt med `pip install -e .`.
+3. 🔑 Udfyld `.env` ud fra `.env.example`.
+4. 📄 Kopiér `config/ticktick.example.yaml` til `config/ticktick.yaml`.
+5. 🎯 Sæt `live_test_project_name` og `live_create_allowed_project_names` til din testliste.
 
-## Kommandoer
+## ⌨️ Kommandoer
 
-- `python -m ticktick_field_guide.cli live-probe`
-- `python -m ticktick_field_guide.cli live-create-experiment`
-- `python -m ticktick_field_guide.cli live-field-scan`
+- 🛰️ `python -m ticktick_field_guide.cli live-probe`
+- 🧪 `python -m ticktick_field_guide.cli live-create-experiment`
+- 🔬 `python -m ticktick_field_guide.cli live-field-scan`
 
-## Sikkerhed
+## 🛡️ Sikkerhed
 
-- skriveadgang bør kun pege på en dedikeret testliste
-- `config/ticktick.yaml` begrænser hvilke lister der er tilladt til create-tests
-- rapporter skrives til `output/`
+- 🎯 skriveadgang bør kun pege på en dedikeret testliste
+- 🔒 `config/ticktick.yaml` begrænser hvilke lister der er tilladt til create-tests
+- 📝 rapporter skrives til `output/`
 
-## Feedback
+## 🤝 Feedback
 
 - 🤝 Foretrukken kanal: GitHub issues
 - 🔬 Bedste fit: reproducerbare feltfund, små dokumentationsrettelser og små usability- eller safety-forbedringer
 - 🚫 Ikke tilbudt her: personlig support, kontotroubleshooting eller gennemgang af private eksporter
 - ✨ Hvis du åbner en issue, så hold den lille, konkret og fri for hemmeligheder eller persondata
 
-## Guides
+## 📚 Guides
 
 - 🧭 [Field Guide](docs/TICKTICK_FIELD_GUIDE.md)
 - 🇩🇰 [Field Guide på dansk](docs/TICKTICK_FIELD_GUIDE.da.md)
@@ -77,7 +83,7 @@ Sprog-note:
 - 📚 [Eksempel: live field scan](docs/examples/LIVE_FIELD_SCAN.md)
 - 🌱 [Repo scope](docs/REPO_SCOPE.md)
 
-## Community health
+## 🌱 Community Health
 
 - ⚖️ [Licens](LICENSE)
 - 🤝 [Contributing](CONTRIBUTING.md)
