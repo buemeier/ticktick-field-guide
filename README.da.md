@@ -1,0 +1,57 @@
+<!-- filename_hint: README.da.md -->
+
+# 🧭 TickTick Field Guide
+
+Offentlig proof-of-concept til at forstå TickTick create-felter gennem rigtige live-tests.
+
+Sprog-note:
+- Engelsk er det primære offentlige sprog i dette repo.
+- Den engelske hovedversion er [README.md](README.md).
+- Den danske og engelske dokumentation er tænkt til at have samme betydning.
+
+## Hvad repoet gør
+
+- 🛰️ læser dine TickTick-projekter og lister via Open API
+- 🧪 opretter tydeligt mærkede testopgaver i en dedikeret testliste
+- 🔬 tester uklare felter som `parentId`, `items`, `tags`, `status` og `createdTime`
+- 📝 skriver læsbare Markdown-rapporter, så resultaterne kan deles
+
+## Hvad repoet ikke prøver at være
+
+- ikke en fuld TickTick-SDK
+- ikke en komplet backup-importer
+- ikke skjult skrivning til vilkårlige lister
+
+## Krav
+
+- Python 3.12
+- en TickTick API-token i `.env`
+- en dedikeret testliste i TickTick
+
+## Opsætning
+
+1. Opret et virtuelt miljø.
+2. Installer repoet lokalt med `pip install -e .`.
+3. Udfyld `.env` ud fra `.env.example`.
+4. Kopiér `config/ticktick.example.yaml` til `config/ticktick.yaml`.
+5. Sæt `live_test_project_name` og `live_create_allowed_project_names` til din testliste.
+
+## Kommandoer
+
+- `python -m ticktick_field_guide.cli live-probe`
+- `python -m ticktick_field_guide.cli live-create-experiment`
+- `python -m ticktick_field_guide.cli live-field-scan`
+
+## Sikkerhed
+
+- skriveadgang bør kun pege på en dedikeret testliste
+- `config/ticktick.yaml` begrænser hvilke lister der er tilladt til create-tests
+- rapporter skrives til `output/`
+
+## Guides
+
+- 🧭 [Field Guide](docs/TICKTICK_FIELD_GUIDE.md)
+- 🇩🇰 [Field Guide på dansk](docs/TICKTICK_FIELD_GUIDE.da.md)
+- 📚 [Eksempel: live create](docs/examples/LIVE_CREATE_EXPERIMENT.md)
+- 📚 [Eksempel: live field scan](docs/examples/LIVE_FIELD_SCAN.md)
+- 🌱 [Repo scope](docs/REPO_SCOPE.md)

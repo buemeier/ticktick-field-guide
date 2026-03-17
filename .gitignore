@@ -1,0 +1,10 @@
+# filename_hint: .gitignore
+
+.venv/
+__pycache__/
+*.pyc
+.test-work/
+output/*
+!output/.gitkeep
+config/ticktick.yaml
+*.log

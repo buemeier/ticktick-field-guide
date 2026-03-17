@@ -1,0 +1,10 @@
+# filename_hint: config/ticktick.example.yaml
+
+live_test_project_name: TickTickPlayOffs
+live_test_project_id:
+live_project_fallback_names:
+  - TickTickPlayOffs
+  - Reminder
+  - Inbox
+live_create_allowed_project_names:
+  - TickTickPlayOffs

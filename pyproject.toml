@@ -1,0 +1,28 @@
+# filename_hint: pyproject.toml
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ticktick-field-guide"
+version = "0.1.0"
+description = "Public proof-of-concept for documenting TickTick field behavior"
+requires-python = ">=3.12,<3.13"
+authors = [
+  { name = "Bue Meier" }
+]
+
+[project.scripts]
+ticktick-field-guide = "ticktick_field_guide.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = [".venv", ".pytest-tmp", ".test-work", "pytest-cache-files-*"]
+addopts = "-p no:cacheprovider"
