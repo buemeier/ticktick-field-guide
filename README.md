@@ -4,6 +4,10 @@
 
 Public proof-of-concept for understanding TickTick create fields through real live tests.
 
+Disclaimer:
+- This project is not affiliated with TickTick.
+- It is a research and documentation repo, not legal advice or an official API specification.
+
 Language note:
 - English is the primary public language in this repo.
 - The Danish counterpart is [README.da.md](README.da.md).
@@ -55,3 +59,9 @@ Language note:
 - 📚 [Example: live create](docs/examples/LIVE_CREATE_EXPERIMENT.md)
 - 📚 [Example: live field scan](docs/examples/LIVE_FIELD_SCAN.md)
 - 🌱 [Repo scope](docs/REPO_SCOPE.md)
+
+## Community health
+
+- ⚖️ [License](LICENSE)
+- 🤝 [Contributing](CONTRIBUTING.md)
+- 🛡️ [Security policy](SECURITY.md)

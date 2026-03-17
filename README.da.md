@@ -4,6 +4,10 @@
 
 Offentlig proof-of-concept til at forstå TickTick create-felter gennem rigtige live-tests.
 
+Note:
+- Projektet er ikke tilknyttet TickTick.
+- Det er et research- og dokumentationsrepo, ikke juridisk rådgivning eller en officiel API-spec.
+
 Sprog-note:
 - Engelsk er det primære offentlige sprog i dette repo.
 - Den engelske hovedversion er [README.md](README.md).
@@ -55,3 +59,9 @@ Sprog-note:
 - 📚 [Eksempel: live create](docs/examples/LIVE_CREATE_EXPERIMENT.md)
 - 📚 [Eksempel: live field scan](docs/examples/LIVE_FIELD_SCAN.md)
 - 🌱 [Repo scope](docs/REPO_SCOPE.md)
+
+## Community health
+
+- ⚖️ [Licens](LICENSE)
+- 🤝 [Contributing](CONTRIBUTING.md)
+- 🛡️ [Security policy](SECURITY.md)
