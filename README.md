@@ -18,6 +18,16 @@ Language note:
 - The Danish counterpart is [README.da.md](README.da.md).
 - The Danish and English docs are intended to contain the same meaning.
 
+## Why this exists
+
+💛 This repo exists because figuring out how TickTick works, or how TickTick can be used, has been unexpectedly difficult and more frustrating than expected.
+
+🎉 It has been a real pleasure when it started to work, because TickTick is something I genuinely use in my daily life.
+
+🌱 I am also genuinely excited about cracking it and finding a way to make it work.
+
+🔦 The goal is to make that path clearer, safer, and easier for the next person.
+
 ## What this repo does
 
 - 🛰️ reads your TickTick projects and lists through the Open API
@@ -59,10 +69,10 @@ Language note:
 
 ## Feedback
 
-- Preferred channel: GitHub issues
-- Best fit: reproducible field findings, small documentation fixes, and small usability or safety improvements
-- Not offered here: personal support, account troubleshooting, or review of private exports
-- If you open an issue, keep it small, specific, and free of secrets or personal data
+- 🤝 Preferred channel: GitHub issues
+- 🔬 Best fit: reproducible field findings, small documentation fixes, and small usability or safety improvements
+- 🚫 Not offered here: personal support, account troubleshooting, or review of private exports
+- ✨ If you open an issue, keep it small, specific, and free of secrets or personal data
 
 ## Guides
 

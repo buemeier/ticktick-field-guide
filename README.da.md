@@ -13,6 +13,16 @@ Sprog-note:
 - Den engelske hovedversion er [README.md](README.md).
 - Den danske og engelske dokumentation er tænkt til at have samme betydning.
 
+## Why this exists
+
+💛 Dette repo findes, fordi det har været uventet svært og mere frustrerende end forventet at finde ud af, hvordan TickTick fungerer, eller hvordan TickTick kan bruges.
+
+🎉 Det har været en stor fornøjelse, når det begyndte at virke, fordi TickTick er noget, jeg faktisk bruger i mit daglige liv.
+
+🌱 Jeg er også oprigtigt begejstret for at cracke det og finde en måde at få det til at virke på.
+
+🔦 Målet er at gøre den vej tydeligere, tryggere og lettere for den næste person.
+
 ## Hvad repoet gør
 
 - 🛰️ læser dine TickTick-projekter og lister via Open API
@@ -51,6 +61,13 @@ Sprog-note:
 - skriveadgang bør kun pege på en dedikeret testliste
 - `config/ticktick.yaml` begrænser hvilke lister der er tilladt til create-tests
 - rapporter skrives til `output/`
+
+## Feedback
+
+- 🤝 Foretrukken kanal: GitHub issues
+- 🔬 Bedste fit: reproducerbare feltfund, små dokumentationsrettelser og små usability- eller safety-forbedringer
+- 🚫 Ikke tilbudt her: personlig support, kontotroubleshooting eller gennemgang af private eksporter
+- ✨ Hvis du åbner en issue, så hold den lille, konkret og fri for hemmeligheder eller persondata
 
 ## Guides
 
